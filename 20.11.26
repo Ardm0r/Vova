@@ -1,0 +1,128 @@
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Моя сторінка на GitHub Pages</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(135deg, #dbeafe 0%, #f0f9ff 100%);
+      color: #1e293b;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 640px;
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 36px 28px;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.1);
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #e0f2fe;
+      color: #0369a1;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: 2.2rem;
+      color: #0f172a;
+    }
+
+    p {
+      margin: 0 0 20px;
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color: #475569;
+    }
+
+    .features {
+      text-align: left;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 24px;
+    }
+
+    .features h2 {
+      margin: 0 0 10px;
+      font-size: 1.1rem;
+      color: #0f172a;
+    }
+
+    .features ul {
+      margin: 0;
+      padding-left: 20px;
+      color: #334155;
+      line-height: 1.7;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      background: #2563eb;
+      color: #ffffff;
+      font-weight: 600;
+      padding: 12px 22px;
+      border-radius: 10px;
+      transition: background 0.2s ease;
+    }
+
+    .btn:hover {
+      background: #1d4ed8;
+    }
+
+    footer {
+      margin-top: 22px;
+      font-size: 0.9rem;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="badge">GitHub Pages • Практична робота</div>
+    <h1>Привіт, світ! 🚀</h1>
+    <p>
+      Це моя власна вебсторінка, створена та опублікована за допомогою
+      <strong>GitHub Pages</strong> із доданими стилями й новими елементами.
+    </p>
+
+    <section class="features">
+      <h2>Що реалізовано на сторінці:</h2>
+      <ul>
+        <li>Базова структура HTML5 та коректне кодування UTF-8</li>
+        <li>Оновлений дизайн картки, градієнтний фон і адаптивні відступи</li>
+        <li>Додаткові змістовні блоки, список і кнопка-посилання</li>
+      </ul>
+    </section>
+
+    <a class="btn" href="https://github.com" target="_blank" rel="noopener noreferrer">
+      Перейти на GitHub
+    </a>
+
+    <footer>
+      Створено для практичної роботи з публікації сайтів
+    </footer>
+  </main>
+</body>
+</html>
