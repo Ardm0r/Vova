@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфоліо</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background-color: #c8e6c0;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 900px;
+            margin: 45px auto;
+        }
+
+        .header {
+            width: 100%;
+            padding: 20px;
+            background-color: #4f8b57;
+            text-align: center;
+            color: white;
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+
+        .kredo {
+            text-align: center;
+            font-size: 16px;
+            color: #23452b;
+            margin-bottom: 25px;
+            font-weight: 400;
+        }
+
+        .content {
+            display: flex;
+            gap: 20px;
+            width: 100%;
+        }
+
+        .photo {
+            width: 30%;
+            min-height: 350px;
+            background-color: #a8d5a0;
+            padding: 15px 10px;
+            text-align: center;
+            color: #1c3822;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .photo p {
+            margin: 0 0 15px 0;
+            font-size: 18px;
+        }
+
+        .photo img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+
+        .information {
+            width: 70%;
+            min-height: 350px;
+            background-color: #eff9eb;
+            padding: 25px;
+            color: #1c3822;
+            font-size: 16px;
+        }
+
+        .info-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .info-table th,
+        .info-table td {
+            border: 1px solid #4f8b57;
+            padding: 12px 15px;
+            text-align: left;
+        }
+
+        .info-table th {
+            background-color: #a8d5a0;
+            width: 40%;
+            color: #1c3822;
+        }
+
+        .info-table td {
+            background-color: #ffffff;
+        }
+
+        .footer {
+            width: 100%;
+            padding: 12px;
+            margin: 20px auto;
+            background-color: #4f8b57;
+            text-align: center;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<main class="container">
+
+    <header class="header">
+        ПОРТФОЛІО
+    </header>
+
+    <p class="kredo">
+        Моє життєве кредо: люблю іграть
+    </p>
+
+    <section class="content">
+        <div class="photo">
+            <p>Моє фото</p>
+            <img src="street.jpg" alt="Моє фото">
+        </div>
+        
+        <div class="information">
+            <table class="info-table">
+                <tr>
+                    <th>Ім'я та прізвище</th>
+                    <td>Буяненко Володимир</td>
+                </tr>
+                <tr>
+                    <th>Дата народження</th>
+                    <td>26.08.2010</td>
+                </tr>
+                <tr>
+                    <th>Місце навчання</th>
+                    <td>Ніжинський ліцей</td>
+                </tr>
+                <tr>
+                    <th>Сфери інтересів</th>
+                    <td>Ігри, сон</td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+    <div class="footer">
+        2026 © Buyanenkovolodymyrrr
+    </div>
+
+</main>
+
+</body>
+</html>
